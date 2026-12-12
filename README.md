@@ -29,19 +29,19 @@ Each skill entry uses:
 <!-- SKILLS_TABLE_START -->
 | Skill | Providers | Categories | Stars | Latest release | Description |
 |---|---|---|---:|---|---|
-| [AutoGen](https://github.com/microsoft/autogen) | `Multi` | `Automation`, `Data` | - | - | Multi-agent framework for orchestrating autonomous workflows. |
-| [crewAI](https://github.com/crewAIInc/crewAI) | `Multi` | `Automation`, `Website Builder` | - | - | Agent role-based orchestration for production automation tasks. |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | `Multi` | `Data`, `Automation` | - | - | Stateful graph framework for reliable long-running agents. |
-| [OpenHands](https://github.com/All-Hands-AI/OpenHands) | `Multi` | `Website Builder`, `Automation` | - | - | Software engineering agent platform for coding and task execution. |
-| [browser-use](https://github.com/browser-use/browser-use) | `Multi` | `Website Builder`, `Data` | - | - | Browser automation toolkit for web-native agent skills. |
-| [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) | `Claude` | `Token Optimization`, `Data` | - | - | Claude-focused skill patterns and implementation recipes. |
-| [Google Generative AI Python](https://github.com/google-gemini/generative-ai-python) | `Gemini` | `Data`, `Automation` | - | - | Gemini SDK examples for building agentic workflows. |
-| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | `OpenAI` | `Data`, `Token Optimization` | - | - | Practical patterns for OpenAI-powered agents and tools. |
-| [Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers) | `Multi` | `Data`, `Excel` | - | - | Reusable MCP servers that expand agent tool capabilities. |
-| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | `Multi` | `Photo Editing`, `Video Editing`, `Fashion` | - | - | Node-based visual generation workflows for image/video creative pipelines. |
+| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | `Multi` | `Photo Editing`, `Video Editing`, `Fashion` | 150,946 | v0.48.0 | Node-based visual generation workflows for image/video creative pipelines. |
+| [browser-use](https://github.com/browser-use/browser-use) | `Multi` | `Website Builder`, `Data` | 123,269 | 1.0.12 | Browser automation toolkit for web-native agent skills. |
+| [OpenHands](https://github.com/All-Hands-AI/OpenHands) | `Multi` | `Website Builder`, `Automation` | 95,387 | v1.53.0 | Software engineering agent platform for coding and task execution. |
+| [Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers) | `Multi` | `Data`, `Excel` | 92,776 | v2.8.0 | Reusable MCP servers that expand agent tool capabilities. |
+| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | `OpenAI` | `Data`, `Token Optimization` | 77,796 | - | Practical patterns for OpenAI-powered agents and tools. |
+| [AutoGen](https://github.com/microsoft/autogen) | `Multi` | `Automation`, `Data` | 61,986 | python-v0.7.5 | Multi-agent framework for orchestrating autonomous workflows. |
+| [crewAI](https://github.com/crewAIInc/crewAI) | `Multi` | `Automation`, `Website Builder` | 61,767 | 1.15.52 | Agent role-based orchestration for production automation tasks. |
+| [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) | `Claude` | `Token Optimization`, `Data` | 56,148 | - | Claude-focused skill patterns and implementation recipes. |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | `Multi` | `Data`, `Automation` | 46,210 | 1.3.3 | Stateful graph framework for reliable long-running agents. |
+| [Google Generative AI Python](https://github.com/google-gemini/generative-ai-python) | `Gemini` | `Data`, `Automation` | 2,334 | v0.8.6 | Gemini SDK examples for building agentic workflows. |
 <!-- SKILLS_TABLE_END -->
 
-_Last updated: <!-- LAST_UPDATED -->2026-10-31<!-- LAST_UPDATED_END -->_
+_Last updated: <!-- LAST_UPDATED -->2026-12-12<!-- LAST_UPDATED_END -->_
 
 ## Contributing
 
