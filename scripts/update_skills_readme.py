@@ -11,10 +11,14 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib import error, request
+from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "skills.json"
 README_FILE = ROOT / "README.md"
+MIN_STARS = 100
+DISCOVERY_QUERY = f"topic:agent-skills stars:>={MIN_STARS}"
+MAX_DISCOVERED_PER_RUN = 25
 START_MARKER = "<!-- SKILLS_TABLE_START -->"
 END_MARKER = "<!-- SKILLS_TABLE_END -->"
 DATE_START = "<!-- LAST_UPDATED -->"
@@ -81,6 +85,96 @@ def load_skills() -> list[Skill]:
     return skills
 
 
+def _inferred_tags(repository: dict) -> tuple[list[str], list[str]]:
+    metadata = " ".join(
+        [
+            str(repository.get("name", "")),
+            str(repository.get("description", "")),
+            " ".join(repository.get("topics", [])),
+        ]
+    ).lower()
+
+    providers = [
+        provider
+        for provider, terms in (
+            ("Claude", ("claude",)),
+            ("Gemini", ("gemini",)),
+            ("OpenAI", ("openai",)),
+        )
+        if any(term in metadata for term in terms)
+    ] or ["Multi"]
+
+    category_terms = (
+        ("Video Editing", ("video",)),
+        ("Photo Editing", ("photo", "image")),
+        ("Website Builder", ("website", "web", "browser")),
+        ("Excel", ("excel", "spreadsheet")),
+        ("Fashion", ("fashion",)),
+        ("Token Optimization", ("token", "prompt", "context")),
+        ("Data", ("data", "database", "research")),
+    )
+    categories = [
+        category
+        for category, terms in category_terms
+        if any(term in metadata for term in terms)
+    ] or ["Automation"]
+    return providers, categories
+
+
+def discover_new_skills(existing_skills: list[Skill]) -> list[Skill]:
+    known_repositories = {skill.repo_slug.lower() for skill in existing_skills}
+    discovered = []
+
+    for page in range(1, 11):
+        query = urlencode(
+            {
+                "q": DISCOVERY_QUERY,
+                "sort": "stars",
+                "order": "desc",
+                "per_page": 100,
+                "page": page,
+            }
+        )
+        results = _fetch_json(f"https://api.github.com/search/repositories?{query}")
+        if results is None or not isinstance(results.get("items"), list):
+            raise RuntimeError("GitHub skill repository discovery failed")
+
+        repositories = results["items"]
+        for repository in repositories:
+            if (
+                repository.get("private")
+                or repository.get("fork")
+                or repository.get("archived")
+            ):
+                continue
+            if repository.get("stargazers_count", 0) < MIN_STARS:
+                continue
+            repo_url = repository.get("html_url")
+            if not repo_url:
+                continue
+            skill = Skill(
+                name=repository.get("name") or repository["full_name"].split("/")[-1],
+                repo_url=repo_url,
+                providers=[],
+                categories=[],
+                description=repository.get("description")
+                or "Repository tagged with agent-skills on GitHub.",
+            )
+            repo_slug = skill.repo_slug.lower()
+            if repo_slug in known_repositories:
+                continue
+            skill.providers, skill.categories = _inferred_tags(repository)
+            discovered.append(skill)
+            known_repositories.add(repo_slug)
+            if len(discovered) >= MAX_DISCOVERED_PER_RUN:
+                break
+
+        if len(repositories) < 100 or len(discovered) >= MAX_DISCOVERED_PER_RUN:
+            break
+
+    return discovered
+
+
 def enrich(skill: Skill) -> Skill:
     repo = _fetch_json(f"https://api.github.com/repos/{skill.repo_slug}")
     if repo:
@@ -123,7 +217,28 @@ def replace_last_updated(readme: str) -> str:
 
 
 def main() -> int:
-    skills = [enrich(skill) for skill in load_skills()]
+    skills = load_skills()
+    discovered = discover_new_skills(skills)
+    if discovered:
+        raw = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+        raw.extend(
+            {
+                "name": skill.name,
+                "repo": skill.repo_url,
+                "providers": skill.providers,
+                "categories": skill.categories,
+                "description": skill.description,
+            }
+            for skill in discovered
+        )
+        DATA_FILE.write_text(
+            json.dumps(raw, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        skills.extend(discovered)
+        print(f"Discovered {len(discovered)} new skill repositories")
+
+    skills = [enrich(skill) for skill in skills]
     readme = README_FILE.read_text(encoding="utf-8")
     readme = replace_section(readme, START_MARKER, END_MARKER, markdown_table(skills))
     readme = replace_last_updated(readme)

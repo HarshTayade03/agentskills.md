@@ -2,6 +2,8 @@
 
 A curated, community-driven list of **popular agentic skill repositories** across providers and use-cases.
 
+This project is a catalog, not a mirror: it stores skill metadata and links to the original GitHub repositories. It does not clone or copy their source files.
+
 Inspired by awesome-lists, this project tracks skills with consistent tags so users can quickly find the right repository by:
 - **Provider/model** (Claude, Gemini, OpenAI, multi-provider, etc.)
 - **Category** (video editing, photo editing, website building, excel, data, fashion, token minimization, and more)
@@ -13,10 +15,10 @@ Inspired by awesome-lists, this project tracks skills with consistent tags so us
 ## How this works
 
 - Skills are stored in `data/skills.json`
-- `scripts/update_skills_readme.py` refreshes metadata (stars + latest release)
-- GitHub Actions runs automatic refreshes:
-  - Weekly full refresh
-  - Daily release polling to catch important releases quickly
+- Each entry stores metadata, the repository link, and supported model providers; skills remain in their original repositories
+- `scripts/update_skills_readme.py` discovers up to 25 new public GitHub repositories per run tagged `agent-skills` with at least 100 stars, using GitHub API metadata only
+- The updater refreshes catalog metadata (stars + latest release), without downloading or cloning listed repositories
+- GitHub Actions runs the refresh every 12 hours and weekly
 
 ## Tagging model
 
