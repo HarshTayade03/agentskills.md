@@ -22,6 +22,8 @@ Thanks for helping grow this agent skills library.
 - `providers` must include one or more: `Claude`, `Gemini`, `OpenAI`, `Multi`
 - `categories` should describe practical use-cases (for example: `Video Editing`, `Photo Editing`, `Website Builder`, `Excel`, `Data`, `Fashion`, `Token Optimization`)
 
+This project stores catalog metadata and links; skill source files stay in their original repositories and are never cloned or copied here. Public repositories tagged `agent-skills` with at least 100 stars are added automatically, up to 25 per run. The updater infers provider and category tags from GitHub metadata; please correct those tags when they do not accurately describe the project.
+
 ## Validation
 
 Run:
@@ -30,7 +32,7 @@ Run:
 python scripts/update_skills_readme.py
 ```
 
-This refreshes the generated table in `README.md`.
+This discovers eligible repository metadata, updates `data/skills.json`, and refreshes the generated table in `README.md`.
 
 ## Review expectations
 

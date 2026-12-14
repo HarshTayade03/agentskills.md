@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Update skills table
+      - name: Discover skill metadata and update table
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_skills_readme.py
@@ -34,7 +34,8 @@ jobs:
           commit-message: "chore: refresh agent skills list"
           title: "chore: refresh agent skills list"
           body: |
-            Automated refresh of the curated agent skills list.
+            Automated refresh of catalog metadata and links only. Listed repositories are not cloned or copied.
+            - discovers up to 25 public repositories tagged `agent-skills` with at least 100 stars
             - updates stars
             - updates latest release tags
             - updates last-refreshed date
