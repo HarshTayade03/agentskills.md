@@ -2,71 +2,404 @@
   {
     "name": "AutoGen",
     "repo": "https://github.com/microsoft/autogen",
-    "providers": ["Multi"],
-    "categories": ["Automation", "Data"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation",
+      "Data"
+    ],
     "description": "Multi-agent framework for orchestrating autonomous workflows."
   },
   {
     "name": "crewAI",
     "repo": "https://github.com/crewAIInc/crewAI",
-    "providers": ["Multi"],
-    "categories": ["Automation", "Website Builder"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation",
+      "Website Builder"
+    ],
     "description": "Agent role-based orchestration for production automation tasks."
   },
   {
     "name": "LangGraph",
     "repo": "https://github.com/langchain-ai/langgraph",
-    "providers": ["Multi"],
-    "categories": ["Data", "Automation"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Data",
+      "Automation"
+    ],
     "description": "Stateful graph framework for reliable long-running agents."
   },
   {
     "name": "OpenHands",
     "repo": "https://github.com/All-Hands-AI/OpenHands",
-    "providers": ["Multi"],
-    "categories": ["Website Builder", "Automation"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Website Builder",
+      "Automation"
+    ],
     "description": "Software engineering agent platform for coding and task execution."
   },
   {
     "name": "browser-use",
     "repo": "https://github.com/browser-use/browser-use",
-    "providers": ["Multi"],
-    "categories": ["Website Builder", "Data"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Website Builder",
+      "Data"
+    ],
     "description": "Browser automation toolkit for web-native agent skills."
   },
   {
     "name": "Anthropic Cookbook",
     "repo": "https://github.com/anthropics/anthropic-cookbook",
-    "providers": ["Claude"],
-    "categories": ["Token Optimization", "Data"],
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Token Optimization",
+      "Data"
+    ],
     "description": "Claude-focused skill patterns and implementation recipes."
   },
   {
     "name": "Google Generative AI Python",
     "repo": "https://github.com/google-gemini/generative-ai-python",
-    "providers": ["Gemini"],
-    "categories": ["Data", "Automation"],
+    "providers": [
+      "Gemini"
+    ],
+    "categories": [
+      "Data",
+      "Automation"
+    ],
     "description": "Gemini SDK examples for building agentic workflows."
   },
   {
     "name": "OpenAI Cookbook",
     "repo": "https://github.com/openai/openai-cookbook",
-    "providers": ["OpenAI"],
-    "categories": ["Data", "Token Optimization"],
+    "providers": [
+      "OpenAI"
+    ],
+    "categories": [
+      "Data",
+      "Token Optimization"
+    ],
     "description": "Practical patterns for OpenAI-powered agents and tools."
   },
   {
     "name": "Model Context Protocol Servers",
     "repo": "https://github.com/modelcontextprotocol/servers",
-    "providers": ["Multi"],
-    "categories": ["Data", "Excel"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Data",
+      "Excel"
+    ],
     "description": "Reusable MCP servers that expand agent tool capabilities."
   },
   {
     "name": "ComfyUI",
     "repo": "https://github.com/comfyanonymous/ComfyUI",
-    "providers": ["Multi"],
-    "categories": ["Photo Editing", "Video Editing", "Fashion"],
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Photo Editing",
+      "Video Editing",
+      "Fashion"
+    ],
     "description": "Node-based visual generation workflows for image/video creative pipelines."
+  },
+  {
+    "name": "rea",
+    "repo": "https://github.com/morluto/rea",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+  },
+  {
+    "name": "ponytail",
+    "repo": "https://github.com/DietrichGebert/ponytail",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+  },
+  {
+    "name": "skills",
+    "repo": "https://github.com/anthropics/skills",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Public repository for Agent Skills"
+  },
+  {
+    "name": "gstack",
+    "repo": "https://github.com/garrytan/gstack",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
+  },
+  {
+    "name": "taste-skill",
+    "repo": "https://github.com/Leonxlnx/taste-skill",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Photo Editing",
+      "Website Builder"
+    ],
+    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+  },
+  {
+    "name": "impeccable",
+    "repo": "https://github.com/pbakaus/impeccable",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+  },
+  {
+    "name": "agent-skills",
+    "repo": "https://github.com/addyosmani/agent-skills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Production-grade engineering skills for AI coding agents."
+  },
+  {
+    "name": "paperclip",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "The open-source app everyone uses to manage agents at work"
+  },
+  {
+    "name": "open-design",
+    "repo": "https://github.com/nexu-io/open-design",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing",
+      "Photo Editing",
+      "Website Builder"
+    ],
+    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace."
+  },
+  {
+    "name": "archify",
+    "repo": "https://github.com/tt-a1i/archify",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing"
+    ],
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+  },
+  {
+    "name": "hyperframes",
+    "repo": "https://github.com/heygen-com/hyperframes",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing"
+    ],
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+  },
+  {
+    "name": "career-ops",
+    "repo": "https://github.com/career-ops-hq/career-ops",
+    "providers": [
+      "Claude",
+      "Gemini"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs."
+  },
+  {
+    "name": "last30days-skill",
+    "repo": "https://github.com/mvanhorn/last30days-skill",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Data"
+    ],
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+  },
+  {
+    "name": "diagram-design",
+    "repo": "https://github.com/cathrynlavery/diagram-design",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Data"
+    ],
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+  },
+  {
+    "name": "humanizer",
+    "repo": "https://github.com/blader/humanizer",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Agent skill that removes signs of AI-generated writing from text"
+  },
+  {
+    "name": "awesome-claude-skills",
+    "repo": "https://github.com/ComposioHQ/awesome-claude-skills",
+    "providers": [
+      "Claude",
+      "Gemini",
+      "OpenAI"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows"
+  },
+  {
+    "name": "marketingskills",
+    "repo": "https://github.com/coreyhaines31/marketingskills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+  },
+  {
+    "name": "skills",
+    "repo": "https://github.com/emilkowalski/skills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Skills for Designers and Engineers."
+  },
+  {
+    "name": "scientific-agent-skills",
+    "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Data"
+    ],
+    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard."
+  },
+  {
+    "name": "awesome-claude-code",
+    "repo": "https://github.com/hesreallyhim/awesome-claude-code",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins"
+  },
+  {
+    "name": "open-code-review",
+    "repo": "https://github.com/alibaba/open-code-review",
+    "providers": [
+      "OpenAI"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+  },
+  {
+    "name": "cherry-studio",
+    "repo": "https://github.com/CherryHQ/cherry-studio",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Your AI workspace for models, agents, and productivity."
+  },
+  {
+    "name": "awesome-openclaw-skills",
+    "repo": "https://github.com/VoltAgent/awesome-openclaw-skills",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
+  },
+  {
+    "name": "agentic-awesome-skills",
+    "repo": "https://github.com/sickn33/agentic-awesome-skills",
+    "providers": [
+      "Claude",
+      "Gemini"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+  },
+  {
+    "name": "reactive-resume",
+    "repo": "https://github.com/reactive-resume/reactive-resume",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!"
   }
 ]
