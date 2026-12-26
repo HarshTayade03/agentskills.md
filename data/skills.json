@@ -401,5 +401,291 @@
       "Automation"
     ],
     "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!"
+  },
+  {
+    "name": "agents",
+    "repo": "https://github.com/wshobson/agents",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
+  },
+  {
+    "name": "awesome-copilot",
+    "repo": "https://github.com/github/awesome-copilot",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
+  },
+  {
+    "name": "nuwa-skill",
+    "repo": "https://github.com/alchaincyf/nuwa-skill",
+    "providers": [
+      "Claude",
+      "Gemini"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks."
+  },
+  {
+    "name": "book-to-skill",
+    "repo": "https://github.com/virgiliojr94/book-to-skill",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents."
+  },
+  {
+    "name": "claude-code-skills",
+    "repo": "https://github.com/VoltAgent/claude-code-skills",
+    "providers": [
+      "Claude",
+      "Gemini"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more."
+  },
+  {
+    "name": "claude-code-templates",
+    "repo": "https://github.com/davila7/claude-code-templates",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods"
+  },
+  {
+    "name": "cognee",
+    "repo": "https://github.com/topoteretes/cognee",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Token Optimization",
+      "Data"
+    ],
+    "description": "Cognee: AI Memory for Agents"
+  },
+  {
+    "name": "lemo-opuscar",
+    "repo": "https://github.com/lemomo-ai/lemo-opuscar",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing",
+      "Website Builder",
+      "Token Optimization"
+    ],
+    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+  },
+  {
+    "name": "cli",
+    "repo": "https://github.com/googleworkspace/cli",
+    "providers": [
+      "Gemini"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": " Community CLI for Google Workspace APIs."
+  },
+  {
+    "name": "huashu-design",
+    "repo": "https://github.com/alchaincyf/huashu-design",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent"
+  },
+  {
+    "name": "claude-skills",
+    "repo": "https://github.com/alirezarezvani/claude-skills",
+    "providers": [
+      "Claude",
+      "Gemini",
+      "OpenAI"
+    ],
+    "categories": [
+      "Token Optimization",
+      "Data"
+    ],
+    "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills."
+  },
+  {
+    "name": "AiToEarn",
+    "repo": "https://github.com/yikart/AiToEarn",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Let's use AI to Earn!"
+  },
+  {
+    "name": "SkillSpector",
+    "repo": "https://github.com/NVIDIA/SkillSpector",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Token Optimization",
+      "Data"
+    ],
+    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them."
+  },
+  {
+    "name": "ego-lite",
+    "repo": "https://github.com/citrolabs/ego-lite",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Website Builder"
+    ],
+    "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config."
+  },
+  {
+    "name": "video-shotcraft",
+    "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing"
+    ],
+    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export."
+  },
+  {
+    "name": "pm-skills",
+    "repo": "https://github.com/phuryn/pm-skills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth."
+  },
+  {
+    "name": "planning-with-files",
+    "repo": "https://github.com/OthmanAdi/planning-with-files",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi."
+  },
+  {
+    "name": "baoyu-skills",
+    "repo": "https://github.com/JimLiu/baoyu-skills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Repository tagged with agent-skills on GitHub."
+  },
+  {
+    "name": "agentskills",
+    "repo": "https://github.com/agentskills/agentskills",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Specification and documentation for Agent Skills"
+  },
+  {
+    "name": "elephant-goldfish-model",
+    "repo": "https://github.com/google/elephant-goldfish-model",
+    "providers": [
+      "Claude",
+      "Gemini"
+    ],
+    "categories": [
+      "Token Optimization"
+    ],
+    "description": "Open-source plugin for designing and reviewing software with agents"
+  },
+  {
+    "name": "distilly",
+    "repo": "https://github.com/titanwings/distilly",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）."
+  },
+  {
+    "name": "editor",
+    "repo": "https://github.com/pascalorg/editor",
+    "providers": [
+      "Multi"
+    ],
+    "categories": [
+      "Website Builder"
+    ],
+    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI."
+  },
+  {
+    "name": "brag",
+    "repo": "https://github.com/latent-spaces/brag",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing"
+    ],
+    "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command."
+  },
+  {
+    "name": "khazix-skills",
+    "repo": "https://github.com/KKKKhazix/khazix-skills",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Automation"
+    ],
+    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+  },
+  {
+    "name": "rea-video",
+    "repo": "https://github.com/JuneYaooo/rea-video",
+    "providers": [
+      "Claude"
+    ],
+    "categories": [
+      "Video Editing",
+      "Token Optimization"
+    ],
+    "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。"
   }
 ]
